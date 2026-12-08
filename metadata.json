@@ -1,0 +1,6 @@
+{
+  "name": "Atlas CoreArchitect & Multi-Agent OS",
+  "description": "Advanced multi-agent workflow orchestration, system architecture diagramming, and interactive online code compiler sandbox powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
